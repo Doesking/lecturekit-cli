@@ -1,0 +1,1 @@
+{"max_segment_seconds":180,"overlap_seconds":5,"segments":[{"duration":90.0,"end":90.0,"file":"segment_000.wav","index":0,"source":"测试课录音.wav","start":0.0},{"duration":90.0,"end":175.0,"file":"segment_001.wav","index":1,"source":"测试课录音.wav","start":85.0}],"version":1}

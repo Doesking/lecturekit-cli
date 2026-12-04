@@ -1,0 +1,18 @@
+$ time lecturekit examples/中文课5分钟.wav
+[2026-12-04 13:18:38.642] [ctranslate2] [thread 5974893] [warning] Tip: experimental MPS backend is available and often 2x+ faster than CPU on Apple Silicon (varies by workload and hardware). Try device="mps".
+[pipeline] segment：2 段（含 5s 重叠）
+[transcribe] 术语表: 29 词（其中 5 条别名）
+[transcribe] 模型 small (int8) 加载中…
+[transcribe] 本地缓存命中，离线加载 small
+[transcribe] segment 0: 453 词, 633 字, 0 处术语纠正 → segment_000.json
+[transcribe] segment 1: 392 词, 491 字, 0 处术语纠正 → segment_001.json
+[transcribe] 转写报告: 0 处替换 → transcript_report.json
+[understand] 4 概念 / 18 条结构化条目 → understanding.json
+[generate] 14 条结构化条目（id 已对齐）→ entries.json + notes.md
+[verify] entries 14 = kept 14 + dropped 0；notes/sources 同批（14 个 id）
+[verify] 时间戳：解析 14/14 条，其中 14 条按词级时间戳修正
+[verify] ✅ 验证门通过
+[pipeline] 五件套已组装：notes.md, deck.apkg, quiz.md, sources.json, verify_report.json
+[pipeline] 完成，总耗时 69s → 5 件学习包文件
+📝 学习包已生成: out/notes.md
+/Users/chrishang/WorkBuddy/2026-12-04-10-24-47/lecturekit/.venv/bin/python -m  162.06s user 13.08s system 250% cpu 1:09.80 total

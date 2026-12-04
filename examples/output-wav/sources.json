@@ -1,0 +1,114 @@
+[
+  {
+    "id": "def-f2285a7f",
+    "kind": "definition",
+    "term": "量词",
+    "start": 12.44,
+    "source_time": "00:12",
+    "quote": "首先,量词是中文里很重要的一个部分"
+  },
+  {
+    "id": "def-4833cb7c",
+    "kind": "definition",
+    "term": "各",
+    "start": 39.3,
+    "source_time": "00:39",
+    "quote": "各是最常用的量词,它可以用在很多东西上,比如,一个人、一个苹果、一个问题、一个想法"
+  },
+  {
+    "id": "def-e0b4116b",
+    "kind": "definition",
+    "term": "本",
+    "start": 56.96,
+    "source_time": "00:56",
+    "quote": "本专门用来述书和本子"
+  },
+  {
+    "id": "def-9fcd6bff",
+    "kind": "definition",
+    "term": "章",
+    "start": 68.34,
+    "source_time": "01:08",
+    "quote": "章用来述扁平的东西"
+  },
+  {
+    "id": "def-8da1741f",
+    "kind": "definition",
+    "term": "知",
+    "start": 92.82,
+    "source_time": "01:32",
+    "quote": "知用来述细长的东西"
+  },
+  {
+    "id": "def-3c41ac23",
+    "kind": "definition",
+    "term": "见",
+    "start": 103.3,
+    "source_time": "01:43",
+    "quote": "见用来述衣服和事情"
+  },
+  {
+    "id": "def-371a03f8",
+    "kind": "definition",
+    "term": "双",
+    "start": 114.02,
+    "source_time": "01:54",
+    "quote": "双用来述承对的东西"
+  },
+  {
+    "id": "cause-965acd6d",
+    "kind": "cause",
+    "term": "用个通常不会错 → 不知道用什么量词的时候",
+    "start": 49.88,
+    "source_time": "00:49",
+    "quote": "当你不知道用什么量词的时候,用个通常不会错"
+  },
+  {
+    "id": "cause-87818d85",
+    "kind": "cause",
+    "term": "但是它的桌面是平的 → 桌子虽然很厚",
+    "start": 76.28,
+    "source_time": "01:16",
+    "quote": "桌子虽然很厚,但是它的桌面是平的"
+  },
+  {
+    "id": "cause-198bb0e1",
+    "kind": "cause",
+    "term": "所以用双 → 鞋和袜子都是乘双的",
+    "start": 120.94,
+    "source_time": "02:00",
+    "quote": "鞋和袜子都是乘双的,所以用双"
+  },
+  {
+    "id": "formula-f101d426",
+    "kind": "formula",
+    "term": "口诀",
+    "start": 195.82,
+    "source_time": "03:15",
+    "quote": "个用来数人合物 书本本字要用本张书纸张合桌面 支书细长笔合啦 建书衣服合事情 双书成对邪合瓦"
+  },
+  {
+    "id": "example-3a74d91d",
+    "kind": "example",
+    "term": "例子",
+    "start": 132.26,
+    "source_time": "02:12",
+    "quote": "第一个、书、对、一本书、第二个、苹果、对、一个苹果、第三个、照片、对、一张照片、第四个、笔、对、一只笔、第五个、鞋、对、一双鞋"
+  },
+  {
+    "id": "example-6ff8db56",
+    "kind": "example",
+    "term": "例子",
+    "start": 156.2,
+    "source_time": "02:36",
+    "quote": "服务员说,您好,请问几位,客人说,两位,服务员说,好的,请坐,您想吃什么?客人说,我要一碗米饭,一个西红柿炒鸡蛋,还有一瓶水"
+  },
+  {
+    "id": "confusion-b1d4f9f0",
+    "kind": "confusion",
+    "term": "个 / 本",
+    "start": 195.82,
+    "source_time": "03:15",
+    "quote": "个用来数人合物 书本本字要用本"
+  }
+]

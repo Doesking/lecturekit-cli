@@ -1,0 +1,12 @@
+$ time lecturekit references/en-lesson/audio/en-lesson.wav --out examples/output-en
+[pipeline] segment：2 段（含 5s 重叠）
+[transcribe] 模型 small (int8) 加载中…（本地缓存命中，离线加载）
+[understand] 11 概念 / 29 条结构化条目 → understanding.json
+[generate] 18 条结构化条目（id 已对齐）→ entries.json + notes.md
+[verify] entries 18 = kept 17 + dropped 1；notes/sources 同批（17 个 id）
+[verify] 时间戳：解析 17/17 条，其中 17 条按词级时间戳修正
+[verify] ⚠ 删除明细已记入报告，不静默丢数据（look after / look for：quote 无原文支撑）
+[verify] ✅ 验证门通过
+[pipeline] 五件套已组装：notes.md, deck.apkg, quiz.md, sources.json, verify_report.json
+[pipeline] 完成，总耗时 85s → 5 件学习包文件
+📝 学习包已生成: examples/output-en/notes.md

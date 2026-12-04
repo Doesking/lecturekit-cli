@@ -1,0 +1,49 @@
+{
+  "version": 2,
+  "entries_total": 18,
+  "kept": 17,
+  "dropped": 1,
+  "counts_consistent": true,
+  "kept_ids": [
+    "def-9cca6f48",
+    "def-3ca8ecfb",
+    "def-2a2e4f6f",
+    "def-9c79c62b",
+    "def-29305fba",
+    "def-260a033e",
+    "def-c8f26166",
+    "def-d347d60d",
+    "def-2ad0e6e9",
+    "def-0cf4c599",
+    "def-79925300",
+    "cause-8579f068",
+    "cause-5a18a529",
+    "formula-885d0276",
+    "example-e22253ad",
+    "example-8433d64e",
+    "example-2429ac70"
+  ],
+  "dropped_ids": [
+    "confusion-48192841"
+  ],
+  "dropped_items": [
+    {
+      "id": "confusion-48192841",
+      "entry": {
+        "id": "confusion-48192841",
+        "kind": "confusion",
+        "term": "look after / look for",
+        "text": "look after means to take care of someone or something for a period of time; look for means to search for something you've lost",
+        "quote": "Which means to take care of someone or something for a period of time. Which means to search for something you've lost.",
+        "start": 12.5
+      },
+      "reason": "quote 在转写文本中无原文支撑"
+    }
+  ],
+  "timestamps": {
+    "resolved": 17,
+    "retimed": 17,
+    "unresolved": 0
+  },
+  "passed": true
+}

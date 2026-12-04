@@ -1,0 +1,31 @@
+{
+  "version": 2,
+  "entries_total": 14,
+  "kept": 14,
+  "dropped": 0,
+  "counts_consistent": true,
+  "kept_ids": [
+    "def-f2285a7f",
+    "def-4833cb7c",
+    "def-e0b4116b",
+    "def-9fcd6bff",
+    "def-8da1741f",
+    "def-3c41ac23",
+    "def-371a03f8",
+    "cause-965acd6d",
+    "cause-87818d85",
+    "cause-198bb0e1",
+    "formula-f101d426",
+    "example-3a74d91d",
+    "example-6ff8db56",
+    "confusion-b1d4f9f0"
+  ],
+  "dropped_ids": [],
+  "dropped_items": [],
+  "timestamps": {
+    "resolved": 14,
+    "retimed": 14,
+    "unresolved": 0
+  },
+  "passed": true
+}

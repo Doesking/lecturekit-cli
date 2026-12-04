@@ -1,0 +1,32 @@
+# LectureKit 术语表（UTF-8，一行一词，标准词形）
+# # 开头为注释；文件可选，不给就不纠正
+# 别名写法：错形 => 标准词形（精确替换，优先于模糊纠正）
+Silence Satellite => silencedetect
+Intba亮化 => Int8量化
+int8亮化 => Int8量化
+int8亮画 => Int8量化
+Intba亮画 => Int8量化
+LectureKit
+FFmpeg
+faster-whisper
+Ollama
+OpenCC
+Markdown
+GitHub Actions
+pytest
+pyproject
+Int8量化
+API
+CPU
+GPU
+JSON
+CLI
+Anki
+apkg
+结构化抽取
+流水线
+验证门
+繁转简
+静音切分
+词级时间戳
+约束

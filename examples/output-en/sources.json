@@ -1,0 +1,138 @@
+[
+  {
+    "id": "def-9cca6f48",
+    "kind": "definition",
+    "term": "turn on",
+    "start": 16.92,
+    "source_time": "00:16",
+    "quote": "Turn on means to start a device."
+  },
+  {
+    "id": "def-3ca8ecfb",
+    "kind": "definition",
+    "term": "turn off",
+    "start": 22.3,
+    "source_time": "00:22",
+    "quote": "Turn off means to stop it."
+  },
+  {
+    "id": "def-2a2e4f6f",
+    "kind": "definition",
+    "term": "pick up",
+    "start": 35.74,
+    "source_time": "00:35",
+    "quote": "Pick up means to collect someone or something. Often from a place."
+  },
+  {
+    "id": "def-9c79c62b",
+    "kind": "definition",
+    "term": "drop off",
+    "start": 39.98,
+    "source_time": "00:39",
+    "quote": "Drop off means to take someone or something to a place and leave them there."
+  },
+  {
+    "id": "def-29305fba",
+    "kind": "definition",
+    "term": "look after",
+    "start": 54.92,
+    "source_time": "00:54",
+    "quote": "Which means to take care of someone or something for a period of time."
+  },
+  {
+    "id": "def-260a033e",
+    "kind": "definition",
+    "term": "look for",
+    "start": 65.04,
+    "source_time": "01:05",
+    "quote": "Which means to search for something you've lost."
+  },
+  {
+    "id": "def-c8f26166",
+    "kind": "definition",
+    "term": "run out of",
+    "start": 74.88,
+    "source_time": "01:14",
+    "quote": "This means to have no more of something left. Often when you need it."
+  },
+  {
+    "id": "def-d347d60d",
+    "kind": "definition",
+    "term": "get up",
+    "start": 89.62,
+    "source_time": "01:29",
+    "quote": "Get up means to wake up and leave your bed in the morning."
+  },
+  {
+    "id": "def-2ad0e6e9",
+    "kind": "definition",
+    "term": "get along with",
+    "start": 96.5,
+    "source_time": "01:36",
+    "quote": "Get along with means to have a good friendly relationship with someone."
+  },
+  {
+    "id": "def-0cf4c599",
+    "kind": "definition",
+    "term": "put on",
+    "start": 109.2,
+    "source_time": "01:49",
+    "quote": "Put on means to dress yourself in something."
+  },
+  {
+    "id": "def-79925300",
+    "kind": "definition",
+    "term": "take off",
+    "start": 115.32,
+    "source_time": "01:55",
+    "quote": "Take off means to remove clothing."
+  },
+  {
+    "id": "cause-8579f068",
+    "kind": "cause",
+    "term": "could you turn on the air conditioner → It's getting hot in here",
+    "start": 25.34,
+    "source_time": "00:25",
+    "quote": "could you turn on the air conditioner? It's getting hot in here."
+  },
+  {
+    "id": "cause-5a18a529",
+    "kind": "cause",
+    "term": "before I finished writing the report → I ran out of time",
+    "start": 83.86,
+    "source_time": "01:23",
+    "quote": "I ran out of time before I finished writing the report."
+  },
+  {
+    "id": "formula-885d0276",
+    "kind": "formula",
+    "term": "run out of",
+    "start": 74.88,
+    "source_time": "01:14",
+    "quote": "This means to have no more of something left. Often when you need it."
+  },
+  {
+    "id": "example-e22253ad",
+    "kind": "example",
+    "term": "例子",
+    "start": 60.2,
+    "source_time": "01:00",
+    "quote": "my sister looks after the children while I'm at work"
+  },
+  {
+    "id": "example-8433d64e",
+    "kind": "example",
+    "term": "例子",
+    "start": 45.26,
+    "source_time": "00:45",
+    "quote": "I'll pick you up at the station at 9 in the morning"
+  },
+  {
+    "id": "example-2429ac70",
+    "kind": "example",
+    "term": "例子",
+    "start": 80.16,
+    "source_time": "01:20",
+    "quote": "we've run out of milk"
+  }
+]

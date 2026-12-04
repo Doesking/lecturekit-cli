@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "model": "small",
+  "glossary": "glossary.txt",
+  "glossary_terms": 29,
+  "segments": 2,
+  "total_corrections": 6,
+  "corrections": {
+    "segment_000": [
+      {
+        "from": "int8亮画",
+        "to": "Int8量化",
+        "method": "alias"
+      },
+      {
+        "from": "PiProject",
+        "to": "pyproject",
+        "method": "latin"
+      },
+      {
+        "from": "PiTest",
+        "to": "pytest",
+        "method": "latin"
+      },
+      {
+        "from": "Fmpeg",
+        "to": "FFmpeg",
+        "method": "latin"
+      },
+      {
+        "from": "Int8",
+        "to": "int8",
+        "method": "latin"
+      }
+    ],
+    "segment_001": [
+      {
+        "from": "allama",
+        "to": "Ollama",
+        "method": "latin"
+      }
+    ]
+  }
+}

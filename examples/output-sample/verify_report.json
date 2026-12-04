@@ -1,0 +1,59 @@
+{
+  "version": 2,
+  "entries_total": 16,
+  "kept": 14,
+  "dropped": 2,
+  "counts_consistent": true,
+  "kept_ids": [
+    "def-93e010e8",
+    "def-33c393f2",
+    "def-8f053ed3",
+    "def-343906f9",
+    "def-38f70740",
+    "def-89a3a208",
+    "def-ae7c165c",
+    "def-2db11269",
+    "def-72344776",
+    "cause-deffc844",
+    "cause-d0550bb2",
+    "formula-910e1a5a",
+    "example-0957a82c",
+    "example-cd4fc091"
+  ],
+  "dropped_ids": [
+    "def-47c117db",
+    "confusion-2ce23f51"
+  ],
+  "dropped_items": [
+    {
+      "id": "def-47c117db",
+      "entry": {
+        "id": "def-47c117db",
+        "kind": "definition",
+        "term": "模型选型",
+        "text": "转写模型选用Small规格配合IntBah亮化,在CPU上速度和质量取得。抽取模型选用坤34B参数规模的本地小模型。通过Ollama部署。",
+        "quote": "转写模型选用Small规格配合IntBah亮化,在CPU上速度和质量取得。抽取模型选用坤34B参数规模的本地小模型。通过Ollama部署。",
+        "start": 70.0
+      },
+      "reason": "quote 在转写文本中无原文支撑"
+    },
+    {
+      "id": "confusion-2ce23f51",
+      "entry": {
+        "id": "confusion-2ce23f51",
+        "kind": "confusion",
+        "term": "int8量化 / 本地小模型",
+        "text": "int8量化是模型的精度优化技术,本地小模型是指模型的部署方式和规模",
+        "quote": "转写模型选用Small规格配合IntBah亮化,在CPU上速度和质量取得。抽取模型选用坤34B参数规模的本地小模型。通过Ollama部署",
+        "start": 70.0
+      },
+      "reason": "quote 在转写文本中无原文支撑"
+    }
+  ],
+  "timestamps": {
+    "resolved": 14,
+    "retimed": 14,
+    "unresolved": 0
+  },
+  "passed": true
+}

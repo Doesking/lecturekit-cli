@@ -1,0 +1,114 @@
+[
+  {
+    "id": "def-93e010e8",
+    "kind": "definition",
+    "term": "流水线架构设计",
+    "start": 10.7,
+    "source_time": "00:10",
+    "quote": "第一层负责静音切分,使用FFmpeg的silencedetect过滤器,把录音按照静音边界切成小段,并且硬性保证每个片段不超过三分钟。第二层是语音转写,我们使用faster-whisper模型。输出词级时间戳,这样每个词语都有精确的时间位置。第三层是结构化抽取,调用本地部署的Ollama小模型,把转写文本整理成章结合要点,最终渲染成Markdown笔记。"
+  },
+  {
+    "id": "def-33c393f2",
+    "kind": "definition",
+    "term": "红线约束",
+    "start": 48.94,
+    "source_time": "00:48",
+    "quote": "第一,不接入任何付费API,不购买任何云服务。第二,每一层的输入输出都必须走out目录下的文件,层与层之间不允许在内存里直接传递数据。第三,接口契约以设计师发布的总设计方案为准,引擎部的私自修改契约。"
+  },
+  {
+    "id": "def-8f053ed3",
+    "kind": "definition",
+    "term": "性能目标",
+    "start": 73.92,
+    "source_time": "01:13",
+    "quote": "ME里程碑要求一节五分钟的课堂录音,从原始音频到结构化笔记。全程只需要一条命令,并且在十分钟之内完成。"
+  },
+  {
+    "id": "def-343906f9",
+    "kind": "definition",
+    "term": "int8量化",
+    "start": 170.0,
+    "source_time": "02:50",
+    "quote": "int8量化，在CPU上速度和质量取得平衡。中文识别效果足够好。"
+  },
+  {
+    "id": "def-38f70740",
+    "kind": "definition",
+    "term": "本地小模型",
+    "start": 178.38,
+    "source_time": "02:58",
+    "quote": "抽取模型选用坤34B参数规模的本地小模型。通过Ollama部署。推理请求走本地回还地址。完全不产生任何费用。"
+  },
+  {
+    "id": "def-89a3a208",
+    "kind": "definition",
+    "term": "单元测试",
+    "start": 138.1,
+    "source_time": "02:18",
+    "quote": "把每一层都拆成纯函数来测试。第一层的静音解析和切断逻辑可以用合成的静音边界数据直接验证。不需要真实音频。第二层和第三层依赖外部服务,制作冒烟测试,渲染层验证Markdown输出格式"
+  },
+  {
+    "id": "def-ae7c165c",
+    "kind": "definition",
+    "term": "错误处理",
+    "start": 192.9,
+    "source_time": "03:12",
+    "quote": "每一层都有明确的异常类型。比如切分失败会抛出split error。转写失败抛出transcribe error。抽取失败抛出extract error。编排器补货这些异常后给出可读的中文提示。告诉用户缺什么。该装什么。"
+  },
+  {
+    "id": "def-2db11269",
+    "kind": "definition",
+    "term": "三层分离",
+    "start": 222.7,
+    "source_time": "03:42",
+    "quote": "第一层解决音频的物理切分。第二层解决语音道文本的转换。第三层解决文本道知识的体链。每一层都可以独立测试、独立替换。"
+  },
+  {
+    "id": "def-72344776",
+    "kind": "definition",
+    "term": "目录约定",
+    "start": 245.84,
+    "source_time": "04:05",
+    "quote": "中间产物分别放在零腰split、零二transcript、零三extract三个字目录里。每个字目录都有明确的文件命名规则和JSON清单。最终的人读笔记直接输出到out目录下的notes、m、d、文件。"
+  },
+  {
+    "id": "cause-deffc844",
+    "kind": "cause",
+    "term": "选用了int8量化的本地模型,转写和抽取都在CPU上完成,不依赖GPU → 性能目标",
+    "start": 88.24,
+    "source_time": "01:28",
+    "quote": "选用了int8量化的本地模型,转写和抽取都在CPU上完成,不依赖GPU"
+  },
+  {
+    "id": "cause-d0550bb2",
+    "kind": "cause",
+    "term": "每一层都可以独立测试、独立替换。比如未来想换转写引擎。只需要改第二层 → 三层分离",
+    "start": 231.62,
+    "source_time": "03:51",
+    "quote": "每一层都可以独立测试、独立替换。比如未来想换转写引擎。只需要改第二层"
+  },
+  {
+    "id": "formula-910e1a5a",
+    "kind": "formula",
+    "term": "性能目标",
+    "start": 73.92,
+    "source_time": "01:13",
+    "quote": "ME里程碑要求一节五分钟的课堂录音,从原始音频到结构化笔记。全程只需要一条命令,并且在十分钟之内完成"
+  },
+  {
+    "id": "example-0957a82c",
+    "kind": "example",
+    "term": "例子",
+    "start": 141.54,
+    "source_time": "02:21",
+    "quote": "第一层的静音解析和切断逻辑可以用合成的静音边界数据直接验证。不需要真实音频"
+  },
+  {
+    "id": "example-cd4fc091",
+    "kind": "example",
+    "term": "例子",
+    "start": 178.38,
+    "source_time": "02:58",
+    "quote": "抽取模型选用坤34B参数规模的本地小模型。通过Ollama部署。推理请求走本地回还地址。完全不产生任何费用"
+  }
+]

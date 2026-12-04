@@ -1,0 +1,39 @@
+{
+  "counts_consistent": true,
+  "dropped": 1,
+  "dropped_ids": [
+    "definition-47b4ba3e"
+  ],
+  "dropped_items": [
+    {
+      "entry": {
+        "kind": "definition",
+        "quote": "这是一条在转写文本里找不到原文支撑、会被验证门删除的条目。",
+        "start": 175.0,
+        "term": "即将被删除的条目",
+        "text": "这是一条在转写文本里找不到原文支撑、会被验证门删除的条目。",
+        "id": "definition-47b4ba3e"
+      },
+      "reason": "quote 在转写文本中无原文支撑",
+      "id": "definition-47b4ba3e"
+    }
+  ],
+  "entries_total": 8,
+  "kept": 7,
+  "kept_ids": [
+    "definition-d58a9b05",
+    "definition-a0c51b52",
+    "definition-4d70a1ae",
+    "cause-43c8cdde",
+    "confusion-cc820f51",
+    "formula-4f3a3196",
+    "example-fa25ece9"
+  ],
+  "passed": true,
+  "timestamps": {
+    "resolved": 7,
+    "retimed": 7,
+    "unresolved": 0
+  },
+  "version": 2
+}

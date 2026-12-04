@@ -1,0 +1,15 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Engine runtime output (interface contract: layers pass data via out/<stage>/)
+out/
+
+# TTS intermediates
+*.aiff
