@@ -111,6 +111,7 @@ pytest
 - [架构说明](docs/architecture.md) —— 流水线、技术选型、接口契约、验证门细则、版权与隐私
 - [SKILL.md](SKILL.md) —— 供 AI agent（如 Claude Code）复现本流水线的技能说明
 - [演示视频脚本](docs/demo-video.md) —— 30–60 秒演示视频的分镜与录制依据
+- [glossary.txt](glossary.txt) —— 可选术语表（一行一词，支持「错形 => 标准词形」别名），转写后按标准词形纠正；不提供则不纠正
 
 ---
 
